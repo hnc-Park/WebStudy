@@ -10,4 +10,14 @@ function add(a = 1, b = 1) {
   return a + b;
 }
 
-add()
+add(); // 1,1
+add(2, 2); // 2,2
+
+// Rest Parameter : Array
+function sum(a, b, ...numbers) {
+  console.log(a);
+  console.log(b);
+  console.log(numbers);
+}
+
+sum(1, 2, 3, 4, 5, 6, 7, 8);
