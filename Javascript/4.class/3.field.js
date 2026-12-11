@@ -4,7 +4,7 @@
 class Fruit {
   #name; // 생성자에 선언시 없어도 되나 private 지정 위해
   #emoji;
-  #type = '과일';
+  #type = '과일'; // 생성자 없이 초기화
   constructor(name, emoji) {
     this.#name = name; // name key
     this.#emoji = emoji; // emoji key
