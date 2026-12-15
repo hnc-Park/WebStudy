@@ -45,7 +45,7 @@ console.log(deleted);
 let newArr = fruits.slice(0, 2);
 console.log(newArr);
 console.log(fruits);
-newArr = fruits.slice(-1);
+newArr = fruits.slice(1);
 console.log(newArr);
 
 // 여러개의 배열 붙이기. 새 배열 생성. 기존 배열 그대로 유지
