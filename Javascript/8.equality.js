@@ -16,7 +16,7 @@ console.log(true === 1);
 console.log(false == 0); // 숫자 0을 boolean false 로 변환해 값만 비교
 console.log(false === 0);
 
-console.clear();
+//console.clear();
 
 const obj1 = {
   // 0x111
