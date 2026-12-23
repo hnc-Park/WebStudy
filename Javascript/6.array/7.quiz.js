@@ -49,22 +49,19 @@ input2 = ['b', 's', 'g', 's'];
 console.log(common(input1, input2));
 
 // 4.
-// 5이상(보다 큰)의 숫자들의 평균
+// 5이상(보다 큰)의 숫자들의 평균 // 5이상의 filter and reduce
 const nums = [3, 16, 5, 25, 4, 34, 21];
 
-function getAvg(nums)
-{
-  let avg = 0;
-  nums.reduce((su))
-}
+// function getAvg(arr) {
+//   let target = arr.filter((item) => item >= 5);
+//   let sum = target.reduce((sum, value) => (sum += value), 0);
+//   return sum / arr.length;
+// }
 
-let sum = 0;
-let avg = 0;
-nums.forEach((item) => {
-  if (item >= 5) {
-    sum += item;
-  }
-});
+// console.log(getAvg(nums));
 
-avg = sum / nums.length;
-console.log(avg);
+// 고차함수는 배열 item, index, array 순서로 항상 인자를 받는다. 이름은 무관 / 공백 혹은 _ 은 해당 인자 생략
+let result2 = nums
+  .filter((num) => num > 5)
+  .reduce((avg, num, _, array) => avg + num / array.length, 0);
+console.log(result2);
