@@ -39,16 +39,24 @@ console.clear();
 // input : ['b','k','g'] , ['b','s','g','s']
 // output : ['b','g']
 
+function common(arr1, arr2) {
+  return arr1.filter((item) => arr2.includes(item));
+}
+
 input1 = ['b', 'k', 'g'];
 input2 = ['b', 's', 'g', 's'];
 
-output = input1.filter((item) => input2.includes(item));
-
-console.log(output);
+console.log(common(input1, input2));
 
 // 4.
 // 5이상(보다 큰)의 숫자들의 평균
 const nums = [3, 16, 5, 25, 4, 34, 21];
+
+function getAvg(nums)
+{
+  let avg = 0;
+  nums.reduce((su))
+}
 
 let sum = 0;
 let avg = 0;
