@@ -30,6 +30,7 @@ arr = [...fruits1, 'g', ...fruits2]; // fruits1, fruits2 의 원소 (그리고 �
 console.log(arr);
 
 // Object
+// Object 는 항상 shallow copy : home object is shallow copied
 const ellie = { name: 'Ellie', age: 20, home: { address: 'home' } };
 const updated = {
   ...ellie,
@@ -38,5 +39,6 @@ const updated = {
 
 console.log(ellie);
 console.log(updated);
-ellie.home.address
-console.log(ellie.hom);
+ellie.home.address = 'house';
+console.log(ellie);
+console.log(updated);
