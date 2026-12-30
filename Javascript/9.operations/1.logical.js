@@ -48,6 +48,14 @@ obj2.owner || makeOwner(obj2);
 console.log(obj1);
 console.log(obj2);
 
+// null 또는 undefined 인 경우를 확인할때
+let item1 = { price: 1 };
+let item2;
+let price = item1 && item1.price;
+console.log(price);
+price = item2 && item2.price;
+console.log(price);
+
 // 예
 // 기본값 설정
 // default parameter 는 인자를 전달하지 않거나 undefined 전달 시 동작
