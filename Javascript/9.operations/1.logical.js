@@ -6,7 +6,7 @@
 const obj1 = { name: 'dog' };
 const obj2 = { name: 'cat', owner: 'Ellie' };
 
-// 논리연산자가 논리 값 조건에서 사용 시 피연산자는 논리 값으로 해석되어 사용됨
+// 논리연산자가 논리 값 조건에서 사용 시 피연산자는 논리 값으로 해석되어 사용되고, 논리식의 값이 결정될때 까지 피연산자 실행
 if (obj1 && obj2) {
   console.log('둘다 true');
 }
@@ -31,4 +31,33 @@ function changeOwner(animal) {
   animal.owner = '바뀐 주인';
 }
 
+function makeOwner(animal) {
+  if (animal.owner) {
+    throw new Error('주인 있어');
+  }
+  animal.owner = '새로운 주인';
+}
 
+obj1.owner && changeOwner(obj1);
+obj2.owner && changeOwner(obj2);
+console.log(obj1);
+console.log(obj2);
+
+obj1.owner || makeOwner(obj1);
+obj2.owner || makeOwner(obj2);
+console.log(obj1);
+console.log(obj2);
+
+// 예
+// 기본값 설정
+// default parameter 는 인자를 전달하지 않거나 undefined 전달 시 동작
+// 0,-0,null , undefined, '' 등 모든 falshy case 에 대응한 기본값을 설정 위해서는 || 연산자 사용 필요
+function print(message) {
+  const text = message || 'Hello';
+  console.log(text);
+}
+
+print();
+print(undefined);
+print(null);
+print(0);
